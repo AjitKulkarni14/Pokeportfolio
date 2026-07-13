@@ -81,8 +81,8 @@ export const MainMenu: React.FC<Props> = ({ onSelect, theme, onThemeChange }) =>
             <h2 className="mb-4 text-sm md:text-xl leading-relaxed flex items-center gap-2">
               <span className="animate-pulse text-red-500">▼</span> WELCOME TO THE REGION!
             </h2>
-            <p className="flex leading-loose text-[10px] md:text-xs mb-8">{PORTFOLIO_DATA.bio}</p>
-            <p className="leading-loose text-[10px] md:text-xs mb-6">
+            <p className="flex leading-loose text-[8px] md:text-7px mb-8">{PORTFOLIO_DATA.bio}</p>
+            <p className="leading-loose text-[8px] md:text-6px mb-6">
               This is a digital workspace showcasing projects, skills, and experiments. Use the menu to explore.
             </p>
 

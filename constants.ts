@@ -34,7 +34,9 @@ export const PORTFOLIO_DATA = {
   age: "21",
   playTime: "00:00:00",
   id: "14006",
-  bio: "A passionate developer traveling across the digital world to catch modern web frameworks , building reliable and interactive applications along the way. Focused on clean architecture, performance, and usability. Occasionally grinding side quests in games.",
+  bio: `Emboldened by the flame of ambition, A passionate developer traveling across the digital world to catch and use modern web frameworks , building reliable and interactive applications along the way with Leveraging AI for productivity. Focused on clean architecture, performance, and usability. Occasionally grinding side quests in games.
+  
+  Still evolving, never stopped, never will! `,
   badges: [
     { name: "PYTHON", color: "bg-blue-900" },
     { name: "JS/TS", color: "bg-blue-700" },

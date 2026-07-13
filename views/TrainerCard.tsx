@@ -90,22 +90,13 @@ export const TrainerCard: React.FC<Props> = ({ onBack, theme }) => {
                   <div className="bg-gray-100 p-3 md:p-4 border-[2px] border-black rounded shadow-inner flex flex-col">
                      <p className="mb-2 md:mb-3 text-[10px] md:text-xs font-bold border-b border-black inline-block self-start">PROFILE</p>
                      <p className="text-[9px] sm:text-[10px] leading-loose break-words">{PORTFOLIO_DATA.bio}</p>
-                     
-                     {/* Reference to Prof Lab */}
-                     <div className="mt-4 pt-3 border-t-[2px] border-dotted border-gray-400 bg-yellow-100 p-2 border-[2px] border-black rounded-sm shadow-[inset_1px_1px_0_rgba(255,255,255,0.8)]">
-                        <p className="text-[8px] sm:text-[9px] text-gray-800 font-bold flex items-start gap-2 leading-relaxed">
-                           <span className="text-red-600 animate-pulse mt-0.5">▶</span>
-                           TIP: VISIT PROF. Mango (which happens to be developer's favorite fruit) 
-                           IN THE "PROF LAB" TO ASK AI ANY QUESTIONS ABOUT THE TRAINER!
-                        </p>
-                     </div>
                   </div>
                 </div>
 
                 {/* Right Col: Badges */}
                 <div className="flex flex-col h-full">
                   <p className="mb-3 md:mb-4 text-center text-[10px] sm:text-xs md:text-sm">BADGES ({PORTFOLIO_DATA.badges.length})</p>
-                  <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 sm:gap-3 md:gap-4 flex-1 content-start">
+                  <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 sm:gap-3 md:gap-4  content-start">
                     {PORTFOLIO_DATA.badges.map(b => (
                       <div 
                         key={b.name} 
@@ -115,6 +106,14 @@ export const TrainerCard: React.FC<Props> = ({ onBack, theme }) => {
                       </div>
                     ))}
                   </div>
+                  {/* Reference to Prof Lab */}
+                     <div className="mt-4 pt-3 border-t-[2px] border-dotted border-gray-400 bg-yellow-100 p-2 border-[2px] border-black rounded-sm shadow-[inset_1px_1px_0_rgba(255,255,255,0.8)]">
+                        <p className="text-[8px] sm:text-[9px] text-gray-800 font-bold flex items-start gap-2 leading-relaxed">
+                           <span className="text-red-600 animate-pulse mt-0.5">▶</span>
+                           TIP: VISIT PROF. Mango (which happens to be developer's favorite fruit) 
+                           IN THE "PROF LAB" TO ASK AI ANY QUESTIONS ABOUT THE TRAINER!
+                        </p>
+                     </div>
                 </div>
              </div>
            )}
