@@ -66,7 +66,7 @@ export const PORTFOLIO_DATA = {
       category: "DOCUMENT ANALYTICS",
       stack: ["REACT", "PYTHON", "RAG", "VECTOR SEARCH", "OLLAMA", "GEMINI", "REST API"],
       description: "An analytics platform that transforms uploaded documents into searchable knowledge, enabling summaries, sentiment insights, and interactive conversations over the content.",
-      link: "https://github.com/AjitKulkarni10/finlytics_be",
+      link: "https://github.com/AjitKulkarni14/fin_be",
       screenshots: [
         "/screenshots/Screenshot-2026-02-23-105130.png",
         "/screenshots/Screenshot-2026-02-23-105314.png",
@@ -80,7 +80,7 @@ export const PORTFOLIO_DATA = {
       category: "Fullstack App",
       stack: ["REACT", "TYPESCRIPT", "NODE.JS", "EXPRESS", "MONGODB", "REST API", "TAILWIND"],
       description: "A personal knowledge manager designed to capture, organize, and share links and notes from across the web. Built using a scalable backend and a responsive interface for quick access and long-term use.",
-      link: "https://github.com/AjitKulkarni10/SecondBrain",
+      link: "https://github.com/AjitKulkarni14/second_brain",
       screenshots: [
         "/screenshots/Screenshot1.png",
         "/screenshots/Screenshot2.png",
@@ -94,7 +94,7 @@ export const PORTFOLIO_DATA = {
       category: "Core CS / Application",
       stack: ["PYTHON", "Algorithm Design", "WORKLOAD MODELING", "PERFORMANCE ANALYSIS"],
       description: "Developed and evaluated adaptive cache replacement strategy, a dynamic policy switching using simulated workloads, demonstrating improved performance over static policies across diverse access patterns and workloads. and a Research Paper?",
-      link: "https://github.com/AjitKulkarni10/adaptive-cache-policy",
+      link: "https://github.com/AjitKulkarni14/adaptive_cache_policy",
     },
     {
       id: "005",
@@ -117,14 +117,21 @@ export const PORTFOLIO_DATA = {
       role: "Freelancer",
       // company: "what company",
       period: "2022-2023",
-      description: "Worked as a freelancer developing full stack applications and integrations. Caught good experience during this period."
-    }
+      description: "Worked as a freelancer developing multiple full stack applications and integrations. Caught good experience during this period."
+    },
+    {
+    role: "Software Developer",
+    company: "Industry-Sponsored Major Project",
+    period: "2025-2026",
+    description:
+      "Finlytics, an AI-powered financial document/s analysis platform as final-year project. Built features including multi-document summarization, sentiment analysis, and conversational Q&A over financial reports using Retrieval-Augmented Generation (RAG), enabling users to extract insights from complex financial documents efficiently. Saving valuable time to chitchat."
+  } 
   ] as Experience[],
   education: [
     {
       degree: "B.Tech",
       school: "Vishwakarma Institutes of Information Technology",
-      cgpa: "8.76"
+      cgpa: "8.83"
     }
   ] as Education[],
   certifications: [

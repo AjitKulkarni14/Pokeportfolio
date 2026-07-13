@@ -94,7 +94,7 @@ export const MainMenu: React.FC<Props> = ({ onSelect, theme, onThemeChange }) =>
                    className={`w-10 h-10 rounded-full border-[3px] border-black bg-blue-500 shadow-[2px_2px_0_0_#000] hover:-translate-y-1 transition-transform relative ${theme === 'WATER' ? 'ring-4 ring-blue-300 ring-offset-2 ring-offset-white' : ''}`}
                    title="Water Theme"
                  >
-                   {theme === 'WATER' && <div className="absolute -top-3 -right-3 text-[10px] bg-white border border-black px-1 z-20">★</div>}
+                   {theme === 'WATER' && <div className="absolute -top-3 -right-3 text-[10px] bg-white border border-black px-1 z-20">★★</div>}
                  </button>
                  <button 
                    onClick={() => onThemeChange('FIRE')}

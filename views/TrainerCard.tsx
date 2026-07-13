@@ -95,7 +95,7 @@ export const TrainerCard: React.FC<Props> = ({ onBack, theme }) => {
                      <div className="mt-4 pt-3 border-t-[2px] border-dotted border-gray-400 bg-yellow-100 p-2 border-[2px] border-black rounded-sm shadow-[inset_1px_1px_0_rgba(255,255,255,0.8)]">
                         <p className="text-[8px] sm:text-[9px] text-gray-800 font-bold flex items-start gap-2 leading-relaxed">
                            <span className="text-red-600 animate-pulse mt-0.5">▶</span>
-                           TIP: VISIT PROF. Mango (which happens to be this developers favorite fruit) 
+                           TIP: VISIT PROF. Mango (which happens to be developer's favorite fruit) 
                            IN THE "PROF LAB" TO ASK AI ANY QUESTIONS ABOUT THE TRAINER!
                         </p>
                      </div>
@@ -111,7 +111,7 @@ export const TrainerCard: React.FC<Props> = ({ onBack, theme }) => {
                         key={b.name} 
                         className={`aspect-square sm:aspect-auto sm:h-16 md:h-18 border-[2px] md:border-[3px] border-black flex flex-col items-center justify-center p-1 sm:p-2 text-white shadow-[2px_2px_0_0_#000] md:shadow-[3px_3px_0_0_#000] hover:-translate-y-1 hover:shadow-[3px_3px_0_0_#000] transition-transform ${b.color}`}
                       >
-                        <span className="text-[5px] sm:text-[6px] md:text-[8px] text-center font-bold break-words w-full px-1">{b.name}</span>
+                        <span className="text-[6px] sm:text-[7px] md:text-[9px] text-center font-bold break-words w-full px-2">{b.name}</span>
                       </div>
                     ))}
                   </div>
@@ -129,13 +129,13 @@ export const TrainerCard: React.FC<Props> = ({ onBack, theme }) => {
                       <p className="mb-3 md:mb-4 text-[10px] md:text-xs font-bold border-b border-black inline-block">EXPERIENCE</p>
                       <div className="space-y-5 md:space-y-6">
                         {PORTFOLIO_DATA.experience.map((exp, idx) => (
-                          <div key={idx} className="text-[9px] sm:text-[10px] md:text-xs">
+                          <div key={idx} className="text-[8px] sm:text-[9px] md:text-xs">
                             <div className="flex flex-col sm:flex-row sm:justify-between font-bold mb-1 gap-0.5 sm:gap-2">
                                <span className={`${palette.text} break-words`}>{exp.role}</span>
                                <span className="text-gray-500 shrink-0 text-[8px] sm:text-[10px]">{exp.period}</span>
                             </div>
-                            <div className="text-black mb-1.5 md:mb-2 break-words">{exp.company}</div>
-                            <div className="text-gray-600 leading-relaxed text-[8px] md:text-[10px] break-words">
+                            <div className="text-black mb-1.5 md:mb-2 break-words text-[6px] sm:text-[9px]">{exp.company}</div>
+                            <div className="text-gray-600 leading-relaxed text-[7px] md:text-[9px] break-words">
                               {exp.description}
                             </div>
                           </div>
