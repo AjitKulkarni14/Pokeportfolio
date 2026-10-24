@@ -31,3 +31,8 @@ build
 
 temp
 metadata.json
+
+.vercel
+.env*
+
+question
