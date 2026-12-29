@@ -34,9 +34,7 @@ export const PORTFOLIO_DATA = {
   age: "21",
   playTime: "00:00:00",
   id: "14006",
-  bio: `Emboldened by the flame of ambition, A passionate developer traveling across the digital world to catch and use modern web frameworks , building reliable and interactive applications along the way with Leveraging AI for productivity. Focused on clean architecture, performance, and usability. Occasionally grinding side quests in games.
-  
-  Still evolving, never stopped, never will! `,
+  bio: "Emboldened by the flame of ambition, A passionate developer traveling across the digital world to catch and use modern web frameworks, building reliable and interactive applications along the way with Leveraging AI for productivity. \n\nFocused on clean architecture, performance, and usability. \n\nOccasionally grinding side quests in games. \n\nStill evolving, never stopped, never will!",
   badges: [
     { name: "PYTHON", color: "bg-blue-900" },
     { name: "JS/TS", color: "bg-blue-700" },
@@ -64,7 +62,7 @@ export const PORTFOLIO_DATA = {
     {
       id: "002",
       name: "Finlytics",
-      type: "DARK / DATA",
+      type: "WATER / DATA",
       category: "DOCUMENT ANALYTICS",
       stack: ["REACT", "PYTHON", "RAG", "VECTOR SEARCH", "OLLAMA", "GEMINI", "REST API"],
       description: "An analytics platform that transforms uploaded documents into searchable knowledge, enabling summaries, sentiment insights, and interactive conversations over the content.",
@@ -92,10 +90,10 @@ export const PORTFOLIO_DATA = {
     {
       id: "004",
       name: "Cache Replacement",
-      type: "Dark/ CS",
+      type: "Dark / CS",
       category: "Core CS / Application",
       stack: ["PYTHON", "Algorithm Design", "WORKLOAD MODELING", "PERFORMANCE ANALYSIS"],
-      description: "Developed and evaluated adaptive cache replacement strategy, a dynamic policy switching using simulated workloads, demonstrating improved performance over static policies across diverse access patterns and workloads. and a Research Paper?",
+      description: "Developed and evaluated adaptive cache replacement strategy, a dynamic policy switching using simulated workloads, demonstrating improved performance over static policies across diverse access patterns and workloads. and a Research Paper? Best paper award for presentation!!",
       link: "https://github.com/AjitKulkarni14/adaptive_cache_policy",
     },
     {
@@ -111,6 +109,20 @@ export const PORTFOLIO_DATA = {
         "/screenshots/c2.jpeg",
         "/screenshots/c3.jpeg",
         "/screenshots/c4.jpeg"
+      ]
+    },
+    {
+      id: "006",
+      name: "PokePortfolio",
+      type: "METAL / Portfolio",
+      category: "Portfolio website",
+      stack: ["REACT JS", "Typescript", "Tailwind" , "Gemini ai" , "something else that i forgot to add"],
+      description: "Built to showcase my projects, including the one you're looking at right now. (Deja vu? That's just recursion.) \nA personal portfolio showcasing my projects, technical skills, research, and development journey. Built with TypeScript and Tailwind CSS, powered by Gemini AI, and featuring an SMTP-integrated contact system. Deployed on Vercel. \nAnd yes, I spent more time building my portfolio than updating my resume. Priorities, right?",
+      link: "dexfolio.vercel.app",
+      screenshots: [
+        "/screenshots/homepage.png",
+        "/screenshots/contact.png",
+        "/screenshots/trainerCard.png",
       ]
     }
   ] as Project[],
@@ -134,6 +146,11 @@ export const PORTFOLIO_DATA = {
       degree: "B.Tech",
       school: "Vishwakarma Institutes of Information Technology",
       cgpa: "8.83"
+    },
+    {
+      degree: "M.Tech",
+      school: "COEP Technological University (2026-2028)",
+      cgpa: "7.92"
     }
   ] as Education[],
   certifications: [
