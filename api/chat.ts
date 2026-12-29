@@ -1,5 +1,5 @@
 import { GoogleGenAI } from "@google/genai";
-import { PORTFOLIO_DATA } from "../constants";
+import { PORTFOLIO_DATA } from "../constants.js";
 
 type ChatMessage = {
   role: "user" | "assistant";
