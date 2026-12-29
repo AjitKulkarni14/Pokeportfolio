@@ -118,7 +118,7 @@ export const PORTFOLIO_DATA = {
       category: "Portfolio website",
       stack: ["REACT JS", "Typescript", "Tailwind" , "Gemini ai" , "something else that i forgot to add"],
       description: "Built to showcase my projects, including the one you're looking at right now. (Deja vu? That's just recursion.) \nA personal portfolio showcasing my projects, technical skills, research, and development journey. Built with TypeScript and Tailwind CSS, powered by Gemini AI, and featuring an SMTP-integrated contact system. Deployed on Vercel. \nAnd yes, I spent more time building my portfolio than updating my resume. Priorities, right?",
-      link: "dexfolio.vercel.app",
+      link: "https://dexfolio.vercel.app",
       screenshots: [
         "/screenshots/homepage.png",
         "/screenshots/contact.png",
